@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eee6">
+  <meta name="description" content="Ремонт квартир: состав работ, этапы, смета и интерактивный эскиз интерьера.">
+  <title>Мастерская Метра — ремонт квартир</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div class="site-shell" data-theme="light">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Мастерская Метра — в начало"><span class="wordmark-symbol">М</span><span>МЕТРА<small>РЕМОНТ КВАРТИР</small></span></a>
+      <nav class="main-nav" aria-label="Навигация"><a href="#services">Услуги</a><a href="#process">Этапы</a><a href="#room">Конфигуратор</a><a href="#faq">FAQ</a></nav>
+      <div class="header-actions"><button class="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему"><span>☾</span><b>Тёмная</b></button><a class="header-cta" href="#contact">Обсудить проект <span>↗</span></a></div>
+    </header>
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-copy"><div class="eyebrow"><span></span> МАСТЕРСКАЯ МЕТРА · РЕМОНТ КВАРТИР</div><h1>Ремонт квартиры<br>с <em>понятным</em><br>планом.</h1><p class="hero-lede">От первого замера до финальной приёмки: объём работ, материалы и последовательность фиксируем до старта. Вы видите, что происходит и что будет дальше.</p><div class="hero-buttons"><a class="button-dark" href="#contact">Получить план работ <span>↗</span></a><a class="text-link" href="#services">Что входит в ремонт <span>↓</span></a></div><div class="hero-points"><span>Смета до начала</span><span>Этапы и контроль</span><span>Подбор отделки</span></div></div>
+        <div class="hero-visual" id="room">
+          <div class="room-preview static-room" id="roomPreview" data-light="day">
+            <svg class="room-art" viewBox="0 0 700 560" role="img" aria-label="Эскиз гостиной: нажмите на стену, пол или диван, чтобы выбрать поверхность">
+              <defs><linearGradient id="windowLight" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c6d9d5"/><stop offset="1" stop-color="#e9e5d9"/></linearGradient><filter id="softShadow" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+              <rect width="700" height="560" fill="#e9e4d8"/>
+              <polygon class="surface-hit" data-surface="walls" points="90,85 500,45 500,355 90,395" fill="#e9dfd0"/>
+              <polygon class="surface-hit" data-surface="walls" points="500,45 650,115 650,420 500,355" fill="#d5cdbf"/>
+              <polygon class="surface-hit" data-surface="floor" points="90,395 500,355 650,420 240,505" fill="#b88d65"/>
+              <path d="M90 395L500 355M500 355L650 420" fill="none" stroke="#b8aa96" stroke-width="5"/>
+              <polygon points="300,104 427,92 427,227 300,240" fill="#fbf8f1"/><polygon points="310,113 417,103 417,216 310,226" fill="url(#windowLight)"/><path d="M364 108L364 221M310 168L417 157" stroke="#f8f5ec" stroke-width="7"/><path d="M309 225L418 214" stroke="#fffaf0" stroke-width="10"/>
+              <ellipse cx="370" cy="415" rx="172" ry="34" fill="#5b5148" opacity=".17" filter="url(#softShadow)"/>
+              <polygon class="surface-hit" data-surface="sofa" points="153,287 340,267 406,302 220,326" fill="#778272"/><polygon class="surface-hit" data-surface="sofa" points="153,287 220,326 220,398 153,359" fill="#596b5b"/><polygon class="surface-hit" data-surface="sofa" points="220,326 406,302 406,371 220,398" fill="#6b7b68"/><polygon class="surface-hit" data-surface="sofa" points="170,239 341,222 388,249 219,268" fill="#81907b"/><polygon class="surface-hit" data-surface="sofa" points="170,239 219,268 219,326 170,298" fill="#697a68"/><polygon class="surface-hit" data-surface="sofa" points="219,268 388,249 388,302 219,326" fill="#74836f"/>
+              <polygon points="199,266 249,261 276,278 225,284" fill="#e1d3bd"/><polygon points="279,257 328,251 355,268 306,274" fill="#d3c4ad"/><polygon points="275,385 415,368 471,397 331,417" fill="#cfc5b7"/><polygon points="301,349 424,336 463,358 340,372" fill="#a77f59"/><polygon points="301,349 340,372 340,387 301,365" fill="#8c694d"/><polygon points="340,372 463,358 463,373 340,387" fill="#9a7452"/>
+              <path d="M121 390L131 297M130 342L102 308M131 356L164 318M130 326L148 285M130 344L110 282" fill="none" stroke="#51664f" stroke-width="7" stroke-linecap="round"/><ellipse cx="102" cy="308" rx="22" ry="10" fill="#7d8c70" transform="rotate(22 102 308)"/><ellipse cx="164" cy="318" rx="24" ry="10" fill="#71856d" transform="rotate(-28 164 318)"/><ellipse cx="148" cy="285" rx="22" ry="9" fill="#8b9878" transform="rotate(-35 148 285)"/><ellipse cx="110" cy="282" rx="20" ry="9" fill="#798b70" transform="rotate(28 110 282)"/><polygon points="109,382 156,377 167,416 120,422" fill="#a77f62"/>
+              <circle cx="540" cy="164" r="37" fill="#e8d8ba" opacity=".75"/><path d="M505 163Q540 128 575 163" fill="none" stroke="#f6edda" stroke-width="4"/><path d="M500 355L500 45" stroke="#fffaf1" stroke-width="5" opacity=".75"/><path d="M242 505L650 420M240 505L90 395" stroke="#a88b6d" stroke-width="2" opacity=".5"/>
+            </svg>
+            <div class="room-label"><span>ГОСТИНАЯ</span><b>24 м²</b></div><div class="room-tip">Нажмите на стену, пол или диван</div>
+          </div>
+          <div class="config-panel"><div class="config-head"><div><span class="panel-kicker">ИНТЕРАКТИВНЫЙ ЭСКИЗ</span><strong>Соберите свою палитру</strong></div><div class="light-control"><span id="lightLabel">День</span><button type="button" class="light-switch" id="lightSwitch" aria-label="Переключить день и вечер" aria-pressed="false"><i></i></button></div></div><div class="surface-row"><span>Поверхность</span><div class="surface-picks"><button type="button" class="surface-pick is-active" data-surface="walls" aria-pressed="true">Стены</button><button type="button" class="surface-pick" data-surface="floor" aria-pressed="false">Пол</button><button type="button" class="surface-pick" data-surface="sofa" aria-pressed="false">Диван</button></div></div><div class="color-row"><span class="surface-current"><span id="surfaceLabel">Стены</span>: <b id="currentColor">#e9dfd0</b></span><div class="color-swatches"><button type="button" class="color-dot" aria-label="Цвет 1"></button><button type="button" class="color-dot" aria-label="Цвет 2"></button><button type="button" class="color-dot" aria-label="Цвет 3"></button><button type="button" class="color-dot" aria-label="Цвет 4"></button></div></div></div>
+          <span class="visual-index">ЭСКИЗ · 01 / 04</span>
+        </div>
+        <div class="hero-bottom"><span>СМЕТА ДО НАЧАЛА РАБОТ</span><i></i><span>РАБОТА ПО ЭТАПАМ</span><i></i><span>СОГЛАСОВАНИЕ ИЗМЕНЕНИЙ</span></div>
+      </section>
+      <section class="intro-strip"><div><span class="strip-number">01</span><strong>Понятный объём</strong><p>Сначала описываем работы и состав сметы.</p></div><div><span class="strip-number">02</span><strong>Материалы без спешки</strong><p>Сверяем отделку с задачей, уходом и бюджетом.</p></div><div><span class="strip-number">03</span><strong>Приёмка по этапам</strong><p>Проверяем важные узлы до следующего шага.</p></div></section>
+      <section class="services-section" id="services"><div class="section-topline"><span>02 / СОСТАВ РАБОТ</span><span>ОТ ПОДГОТОВКИ ДО ФИНИШНОЙ ОТДЕЛКИ</span></div><div class="section-heading"><h2>Продумываем<br><em>весь</em> маршрут.</h2><p>Точный перечень зависит от состояния квартиры. На замере фиксируем, что нужно сделать, какие решения уже выбраны и что ещё предстоит согласовать.</p></div><div class="work-grid">
+        <article class="work-card"><span class="service-no">01</span><span class="work-icon">⌂</span><h3>Подготовка и демонтаж</h3><p>Обмеры, план работ, защита общих зон, демонтаж старой отделки и вывоз мусора по согласованному плану.</p></article><article class="work-card"><span class="service-no">02</span><span class="work-icon">▤</span><h3>Черновые работы</h3><p>Выравнивание поверхностей, перегородки, стяжка и подготовка основания под выбранные материалы.</p></article><article class="work-card"><span class="service-no">03</span><span class="work-icon">⌁</span><h3>Инженерные системы</h3><p>Электрика, сантехника и вентиляция с привязкой к расстановке мебели и техники.</p></article><article class="work-card"><span class="service-no">04</span><span class="work-icon">◫</span><h3>Чистовая отделка</h3><p>Покраска, плитка, пол, двери, свет и установка финишных элементов.</p></article><article class="work-card"><span class="service-no">05</span><span class="work-icon">◇</span><h3>Комплектация</h3><p>Подбор и заказ согласованных материалов, контроль доставок и сверка количества по этапам.</p></article><article class="work-card"><span class="service-no">06</span><span class="work-icon">✓</span><h3>Приёмка результата</h3><p>Совместный осмотр по помещениям, список замечаний и рекомендации по уходу за отделкой.</p></article>
+      </div></section>
+      <section class="estimate-section" id="estimate"><div class="estimate-copy"><div class="section-topline"><span>03 / СМЕТА</span><span>ПРИНЦИП РАСЧЁТА</span></div><h2>Сначала цифры.<br><em>Потом</em> работы.</h2><p>Стоимость складывается из состояния объекта и выбранных решений. Разделяем работы и материалы, чтобы было видно, откуда берётся сумма.</p><a class="button-dark" href="#contact">Обсудить смету <span>↗</span></a></div><div class="estimate-factors"><div class="factor"><span>01</span><div><strong>Площадь и планировка</strong><p>Замеряем помещения и отмечаем особенности объекта.</p></div></div><div class="factor"><span>02</span><div><strong>Состояние основания</strong><p>Проверяем стены, пол, коммуникации и объём демонтажа.</p></div></div><div class="factor"><span>03</span><div><strong>Состав работ</strong><p>Фиксируем, что делаем сами и какие позиции исключаем.</p></div></div><div class="factor"><span>04</span><div><strong>Материалы и комплектация</strong><p>Согласуем выбранные материалы и способ закупки.</p></div></div></div></section>
+      <section class="packages-section"><div class="section-topline"><span>04 / ФОРМАТЫ</span><span>НАПРАВЛЕНИЯ ДЛЯ ОБСУЖДЕНИЯ</span></div><div class="section-heading"><h2>Выберите <em>масштаб.</em></h2><p>Это отправные точки, а не готовая смета. Состав и стоимость уточняются после осмотра квартиры.</p></div><div class="package-grid"><article class="package-card"><span class="package-label">ОБНОВИТЬ</span><h3>Косметический</h3><p>Для квартиры, которой нужна свежая отделка без полной перестройки инженерии.</p><ul><li>подготовка стен и потолков</li><li>покраска или обои</li><li>замена напольного покрытия</li></ul><a href="#contact">Обсудить формат <span>↗</span></a></article><article class="package-card"><span class="package-label">ПЕРЕСОБРАТЬ</span><h3>Капитальный</h3><p>Для помещений, где важно обновить основание и скрытые коммуникации.</p><ul><li>демонтаж и черновые работы</li><li>электрика и сантехника</li><li>чистовая отделка</li></ul><a href="#contact">Обсудить формат <span>↗</span></a></article><article class="package-card"><span class="package-label">С НУЛЯ ДО ФИНИША</span><h3>Под ключ</h3><p>Для тех, кто хочет вести проект по единому плану от замера до приёмки.</p><ul><li>проектная подготовка</li><li>смета и график работ</li><li>комплектация и контроль этапов</li></ul><a href="#contact">Обсудить формат <span>↗</span></a></article></div></section>
+      <section class="process-section" id="process"><div class="process-intro"><div class="section-topline light"><span>05 / ПОРЯДОК РАБОТ</span></div><h2>Каждый этап<br>на виду.</h2><p>График и точки проверки обсуждаем до начала. Если появляются дополнительные работы, сначала согласуем их влияние на смету и сроки.</p><a class="button-light" href="#contact">Запланировать замер <span>↗</span></a></div><div class="process-list"><article class="process-step"><span class="step-no">01</span><div><h3>Знакомство и замер</h3><p>Уточняем задачу, смотрим состояние квартиры, фиксируем пожелания и ограничения.</p></div><span class="step-arrow">↗</span></article><article class="process-step"><span class="step-no">02</span><div><h3>План и смета</h3><p>Согласуем состав работ, материалы, последовательность и бюджет до начала ремонта.</p></div><span class="step-arrow">↗</span></article><article class="process-step"><span class="step-no">03</span><div><h3>Подготовка объекта</h3><p>Уточняем доступы, защищаем общие зоны и готовим площадку к работам.</p></div><span class="step-arrow">↗</span></article><article class="process-step"><span class="step-no">04</span><div><h3>Работа по этапам</h3><p>Показываем ход работ, согласуем изменения и отмечаем готовность каждого этапа.</p></div><span class="step-arrow">↗</span></article><article class="process-step"><span class="step-no">05</span><div><h3>Осмотр и передача</h3><p>Проверяем помещения по списку и передаём рекомендации по эксплуатации.</p></div><span class="step-arrow">↗</span></article></div></section>
+      <section class="faq-section" id="faq"><div class="section-topline"><span>06 / ЧАСТЫЕ ВОПРОСЫ</span><span>ПЕРЕД ПЕРВЫМ ЗАМЕРОМ</span></div><div class="section-heading"><h2>Хорошие вопросы<br>до <em>старта.</em></h2><p>Ответы помогут подготовиться к разговору. Детали конкретного проекта обсудим после осмотра квартиры.</p></div><div class="faq-list"><details class="faq-item"><summary>С чего начинается расчёт?<span>+</span></summary><p>С осмотра квартиры и списка пожеланий. После этого можно определить состав работ, материалы и подготовить смету.</p></details><details class="faq-item"><summary>Можно ли делать ремонт по комнатам?<span>+</span></summary><p>Да. Последовательность зависит от того, живёте ли вы в квартире, от доступа к коммуникациям и от выбранного объёма работ.</p></details><details class="faq-item"><summary>Кто закупает материалы?<span>+</span></summary><p>Это согласуется до старта. Можно включить подбор и закупки в план проекта либо использовать материалы, выбранные заказчиком.</p></details><details class="faq-item"><summary>Как согласуются изменения?<span>+</span></summary><p>Изменение фиксируется отдельно: что меняется, как это влияет на стоимость и график, и только после согласования добавляется в план.</p></details><details class="faq-item"><summary>Когда известна итоговая стоимость?<span>+</span></summary><p>После уточнения состояния объекта, объёма работ и спецификации материалов. Предварительный ориентир не заменяет смету.</p></details></div></section>
+      <section class="contact-section" id="contact"><div class="contact-copy"><div class="eyebrow"><span></span> СЛЕДУЮЩИЙ ШАГ</div><h2>Обсудим вашу<br><em>квартиру?</em></h2><p>Расскажите, что хотите изменить. Подготовим вопросы для замера и предложим следующий шаг.</p><a class="button-dark" href="#company-details">Контакты компании <span>↘</span></a></div><div class="contact-card" id="company-details"><span class="panel-kicker">КОНТАКТЫ КОМПАНИИ</span><div class="contact-line"><span>Телефон</span><strong>[добавьте номер]</strong></div><div class="contact-line"><span>Город</span><strong>[добавьте город]</strong></div><div class="contact-line"><span>Мессенджер</span><strong>[добавьте ссылку]</strong></div><div class="contact-line"><span>График связи</span><strong>[добавьте часы]</strong></div><p>Перед публикацией замените поля в скобках и согласуйте формулировки с условиями компании.</p></div></section>
+    </main>
+    <footer class="site-footer"><a class="wordmark footer-mark" href="#top"><span class="wordmark-symbol">М</span><span>МЕТРА<small>РЕМОНТ КВАРТИР</small></span></a><span>Черновик сайта · содержание и контакты редактируются</span><a href="#top">Наверх ↑</a></footer>
+    <a class="floating-contact" href="#contact"><span class="contact-spark">✳</span><span>Связаться</span><b>↗</b></a>
+  </div>
+  <script>
+    const shell = document.querySelector('.site-shell');
+    const themeButton = document.querySelector('.theme-toggle');
+    try { shell.dataset.theme = localStorage.getItem('metra-theme') || 'light'; } catch { shell.dataset.theme = 'light'; }
+    function renderTheme() {
+      const dark = shell.dataset.theme === 'dark';
+      themeButton.setAttribute('aria-pressed', String(dark));
+      themeButton.setAttribute('aria-label', dark ? 'Включить светлую тему' : 'Включить тёмную тему');
+      themeButton.innerHTML = dark ? '<span>☼</span><b>Светлая</b>' : '<span>☾</span><b>Тёмная</b>';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#171b18' : '#f2eee6';
+    }
+    renderTheme();
+    themeButton.addEventListener('click', () => {
+      shell.dataset.theme = shell.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('metra-theme', shell.dataset.theme); } catch {}
+      renderTheme();
+    });
+
+    const surfaceLabels = { walls: 'Стены', floor: 'Пол', sofa: 'Диван' };
+    const colorOptions = {
+      walls: ['#e9dfd0','#cbd2c2','#d1d2cf','#c98362'],
+      floor: ['#b88d65','#aa8967','#8f8174','#d0b998'],
+      sofa: ['#667563','#9b725e','#5d6c70','#b69b76'],
+    };
+    const materials = { walls: '#e9dfd0', floor: '#b88d65', sofa: '#667563' };
+    let activeSurface = 'walls';
+    const stage = document.getElementById('roomPreview');
+    const surfaceName = document.getElementById('surfaceLabel');
+    const colorName = document.getElementById('currentColor');
+    const colorButtons = Array.from(document.querySelectorAll('.color-dot'));
+
+    function paintSurface(surface, color) {
+      materials[surface] = color;
+      stage.querySelectorAll('[data-surface="' + surface + '"]').forEach((shape) => {
+        shape.setAttribute('fill', color);
+        shape.style.fill = color;
+      });
+    }
+    function showSurface(surface) {
+      activeSurface = surface;
+      surfaceName.textContent = surfaceLabels[surface];
+      document.querySelectorAll('.surface-pick').forEach((button) => {
+        const selected = button.dataset.surface === surface;
+        button.classList.toggle('is-active', selected);
+        button.setAttribute('aria-pressed', String(selected));
+      });
+      colorButtons.forEach((button, index) => {
+        const color = colorOptions[surface][index];
+        button.style.backgroundColor = color;
+        button.dataset.color = color;
+        button.setAttribute('aria-pressed', String(materials[surface] === color));
+        button.classList.toggle('is-selected', materials[surface] === color);
+      });
+      colorName.textContent = materials[surface];
+    }
+    stage.querySelectorAll('.surface-hit').forEach((shape) => shape.addEventListener('click', () => showSurface(shape.dataset.surface)));
+    document.querySelectorAll('.surface-pick').forEach((button) => button.addEventListener('click', () => showSurface(button.dataset.surface)));
+    colorButtons.forEach((button) => button.addEventListener('click', () => {
+      paintSurface(activeSurface, button.dataset.color);
+      showSurface(activeSurface);
+    }));
+    showSurface('walls');
+
+    document.getElementById('lightSwitch').addEventListener('click', (event) => {
+      const button = event.currentTarget;
+      const evening = stage.dataset.light !== 'evening';
+      stage.dataset.light = evening ? 'evening' : 'day';
+      document.getElementById('lightLabel').textContent = evening ? 'Вечер' : 'День';
+      button.classList.toggle('is-on', evening);
+      button.setAttribute('aria-pressed', String(evening));
+    });
+  </script>
+</body>
+</html>
